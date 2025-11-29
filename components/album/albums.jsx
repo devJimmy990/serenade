@@ -1,4 +1,3 @@
-import React from 'react';
 import AlbumCard from './album_card';
 const RecommendedAlbums = () => {
 
@@ -6,7 +5,7 @@ const RecommendedAlbums = () => {
         <div className="albums">
             <h1>Recommended Albums</h1>
             <div className='album-container containers'>
-                {recommended.map((album) => (<AlbumCard album={album} />))}
+                {recommended.map((album) => (<AlbumCard key={album.title} album={album} />))}
             </div>
         </div>
     );
